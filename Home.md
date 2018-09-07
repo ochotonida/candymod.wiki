@@ -1,2 +1,2 @@
-# Candy World Wiki
+Welcome to the candy world wiki!
 ***
